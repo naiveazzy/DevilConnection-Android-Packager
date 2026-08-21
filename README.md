@@ -1,4 +1,5 @@
 # DevilConnection Android 打包器
+## 该项目由我和dsh合作进行，如果你了解这一点则可以继续阅读
 
 将 Tyrano 游戏《DevilConnection》的游戏资源(`resources/app.asar`,含汉化版)**在本地编译为安卓 APK** 的项目。
 基于 [tyrano2android](https://github.com/Yunbierdika/tyrano2android)(MIT)模板改造,支持 Linux **aarch64 与 x86_64**。
