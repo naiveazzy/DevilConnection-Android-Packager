@@ -1,6 +1,11 @@
 # DevilConnection Android 打包器
 ## 该项目由我和dsh合作进行，如果你了解这一点则可以继续阅读
 **你需要提前准备好游戏本体（汉化补丁需要在winlator上打好），之后便可根据这个项目编译出可在安卓上游玩的APK**
+目前经过测试能够运行的环境如下：
+- archlinux x86_64
+- termux aarch64
+- archlinuxarm with droidspaces aarch64
+
 
 将 Tyrano 游戏《恶魔连结》的游戏资源(`resources/app.asar`,汉化版需自己安装)**在本地编译为安卓 APK** 的项目。
 基于 [tyrano2android](https://github.com/Yunbierdika/tyrano2android)(MIT)模板改造,支持 Linux **aarch64 与 x86_64**。
